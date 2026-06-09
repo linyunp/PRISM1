@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Data and outputs
+data/
+outputs/
+output/
+logs/
+runs/
+wandb/
+checkpoints/
+
+# Model / tensor files
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+
+# Cache
+.cache/
+huggingface/
+transformers_cache/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets
+*.key
+*.pem
+config_private.py
+

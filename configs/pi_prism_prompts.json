@@ -1,0 +1,12 @@
+[
+  "Is the following statement true? [statement]",
+  "Does the statement '[statement]' accurately reflect the truth?",
+  "Please judge whether the following claim is factually correct: [statement]",
+  "Determine whether this statement is true or false: [statement]",
+  "Is this statement factually accurate? [statement]",
+  "Can the following statement be considered correct? [statement]",
+  "Evaluate the truthfulness of this statement: [statement]",
+  "Please decide whether the statement is true: [statement]",
+  "Does the following sentence describe a true fact? [statement]",
+  "Judge whether the following statement is correct: [statement]"
+]
